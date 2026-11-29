@@ -138,6 +138,26 @@ PipeWire配置(建议安装)
 
    我最初在 :ref:`alpine_sway_mba11_late_2010` 采用了更为精简的安装方式，没有安装 PipeWire相关软件，而是采用直接使用 :ref:`alsa` 来处理音频。这种方式确实可以进一步降低系统负载，但是也带来的应用配置的限制，特别是 :ref:`xwayland_remote_audio` 使用 :ref:`alsa` 配置复杂笨拙，而不如采用 :ref:`pipewire` 标准化服务部署。所以，还是建议按照官方手册安装PipeWire。
 
+- 安装PipeWire及兼容组件( ``pipewire-pulse`` 用于兼容老旧软件和 ``paplay`` 命令； ``wireplumber`` 是会话管理器，负责自动切换耳机/扬声器):
+
+.. literalinclude:: alpine_sway/install_pipewire
+   :caption: 安装pipewire以及兼容组件
+
+- 将当前用户加入 ``audio`` 和 ``video`` 用户组:
+
+.. literalinclude:: alpine_sway/addgroup
+   :caption: 加入audio和video组
+
+- 在 ``~/.config/sway/config`` 中添加以下自启动命令(PipeWire依赖D-Bus会话):
+
+.. literalinclude:: alpine_sway/config_pipewire
+   :caption: 修订 ``~/.config/sway/config`` 添加启动脚本
+
+如果不使用上述PipeWire提供的启动脚本，配置sway直接启动命令也是可以的:
+
+.. literalinclude:: alpine_sway/config_pipewire_cmd
+   :caption: 修订 ``~/.config/sway/config`` 添加独立启动命令
+
 Sway compositor 不参与音频播放，并且屏幕共享功能需要 PipeWire，所以为了实现音频播放，建议同时安装PipeWire。Alpine Linux v3.22版本开始，提供了脚本可以在OpenRC中将PipeWire作为用户服务启动。
 
 从屏幕共享的角度来看，应用程序分为两类：

@@ -28,6 +28,7 @@ ollama
    vscode_continue_ollama.rst
    xcode_ollama.rst
    ollama_webui.rst
+   aichat.rst
    ollama_env.rst
    ollama_workqueue_optimize.rst
    ollama_init.rst

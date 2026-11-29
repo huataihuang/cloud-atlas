@@ -33,6 +33,7 @@ Linux桌面
    sakura.rst
    read_ebook_in_linux.rst
    mupdf.rst
+   zathura.rst
    remote_linux_desktop.rst
    light_browser.rst
    netsurf.rst

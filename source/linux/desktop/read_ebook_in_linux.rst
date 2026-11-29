@@ -46,6 +46,11 @@ mupdf
 
 mupdf是一个同时支持 pdf 和 epub 的轻量级文档阅读器，从功能来说其实是最合适的，性能也非常卓越。不过，这个软件是面向 X11 开发的，在 :ref:`sway` 上没有运行，非常遗憾
 
+MuPDF是我使用过最快的且功能最丰富的文档阅读器，所以我在 :ref:`alpine_linux` 平台上也非常想使用它，但是我现在全面采用了 :ref:`sway` 桌面， :ref:`wayland` 平台只有两种方式使用MuPDF:
+
+- 激活 ``XWayland`` 兼容模式
+- :ref:`zathura` 安装MuPDF plugin来实际采用 ``libmupdf`` 引擎
+
 zathura
 ===========
 

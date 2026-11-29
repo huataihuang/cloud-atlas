@@ -24,11 +24,31 @@ FreeBSD初始化
 .. literalinclude:: freebsd_init/chsh
    :caption: 设置bash作为SHELL
 
+设置ssh
+=========
+
+- :ref:`ssh_security_hardening` :
+
+.. literalinclude:: ../../infra_service/ssh/ssh_security_hardening/sshd_config
+   :caption: 配置ssh服务(安全加固)
+
+- 启动ssh:
+
+.. literalinclude:: freebsd_init/ssh
+   :caption: 启动ssh
+
 创建admin账号以及设置sudo
 ============================
 
+- 创建admin账号
+
 .. literalinclude:: freebsd_init/user
    :caption: 创建admin
+
+- (可选)设置sudo
+
+.. literalinclude:: freebsd_init/sudo
+   :caption: 设置sudo
 
 桌面程序安装
 =================

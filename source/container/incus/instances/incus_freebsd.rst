@@ -60,6 +60,22 @@ Incus运行FreeBSD
 
 - 注意退出虚拟机控制台的方法(在 ``incus console`` 连接控制台时会提示): ``ctrl+a`` 然后按 ``q`` (如果在 :ref:`screen` 或其他多路复用器中导致 ``ctrl+a`` 被拦截，则可以来连续 **按两次** ``ctrl+a`` 将组合键透传过去)
 
+初始化
+========
+
+ssh
+-----
+
+由于是非常纯粹干净的 :ref:`freebsd` 15系统，为方便维护，启动 :ref:`ssh` 服务:
+
+.. literalinclude:: ../../../freebsd/startup/freebsd_init/ssh
+   :caption: 启动ssh
+
+需要注意，incus 提供的FreeBSD镜像默认root没有密码(可以从 ``incus console`` 直接登录)，不过 :ref:`ssh` 服务配置可以看到默认是禁止root登录。实际配置参考 :ref:`ssh_security_hardening`
+
+.. literalinclude:: ../../../infra_service/ssh/ssh_security_hardening/sshd_config
+   :caption: 加强 /etc/ssh/sshd_config 配置
+
 参考
 =====
 

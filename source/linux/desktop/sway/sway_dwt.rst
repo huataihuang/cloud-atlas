@@ -35,6 +35,13 @@ Sway环境输入时禁止触摸板(DWT, Disable-while-typing)
 
 这样通过 ``$mod+Shift+t`` 就能切换触摸板激活
 
+此外，如果安装了通知守护进程(如 :ref:`mako` 或 ``dunst`` )以及 ``libnotify`` (提供 ``notify-send`` 命令，则进一步配置sway桌面可以实现通知:
+
+.. literalinclude:: sway_dwt/config_disable_touchpad_notify
+   :caption: 在sway配置中加入切换激活触控板配置并切换通知
+
+
+
 自动联动
 ----------------
 

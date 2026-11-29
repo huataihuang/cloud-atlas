@@ -28,6 +28,8 @@ sway - i3兼容Wayland compositor
    foot_font.rst
    sway_screenshot.rst
    sway_dwt.rst
+   sway_disabe_touchpad.rst
+   mako.rst
 
 .. only::  subproject and html
 

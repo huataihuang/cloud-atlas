@@ -8,6 +8,10 @@ MacBook Air 11" Late 2010安装Alpine Linux的sway桌面
 
    本文在 :ref:`alpine_sway` 基础上重新实践和总结
 
+.. warning::
+
+   虽然在 :ref:`mba11_late_2010` 成功安装 ``nouveau`` 驱动以及 :ref:`sway` ，但是开源驱动是通过逆向工程完成的，对于支持早期的 ``GeForce 320M`` 硬件存在缺陷，显示屏幕的右侧一直有一条水纹波动非常影响使用。所以我最终回退到 :ref:`alpine_i3_mba11_late_2010`
+
 安装显卡驱动
 ===============
 
