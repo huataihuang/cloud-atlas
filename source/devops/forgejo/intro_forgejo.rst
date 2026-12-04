@@ -45,7 +45,7 @@ Forgejo的DIY
 
 由于我个人构建 `Cloud Atlas <https://cloud-atlas.dev>`_ 硬件环境有限(租用虚拟机)，并且也只是个人(小团队)，同时我想更深入的实践和掌握不同开源CI/CD软件的组合，所以我选择 Forgejo 作为基础发布平台:
 
-- 自动化编译发布 :ref:`sphinx-doc` 来完成我的个人技术分享
+- 自动化编译发布 :ref:`sphinx_doc` 来完成我的个人技术分享
 - 自动编译和发布 :ref:`golang` , :ref:`rust` 以及 :ref:`clang` 的软件，并完成测试覆盖
 
 参考

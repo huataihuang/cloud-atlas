@@ -14,6 +14,8 @@ Alpine Linux运行Podman
 .. literalinclude:: alpine_podman/install
    :caption: 安装 podman
 
+注意，这里同时安装了　``podman-compose`` ，这是一个可选的组件，但是会方便部署容器组合(例如　:ref:`podman_compose_ollama_nvidia_a2` )
+
 配置
 =======
 
