@@ -42,6 +42,7 @@ Alpine Linux
    alpine_ssh_docker.rst
    alpine_ssh_macos_locale.rst
    busybox.rst
+   alpine_profile_env.rst
    openrc/index
    uefi/index
    alpine_kvm.rst

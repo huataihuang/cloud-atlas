@@ -24,6 +24,11 @@ Wayland截图工具
 .. literalinclude:: sway_screenshot/install_on_freebsd
    :caption: 安装截屏需要的软件包(FreeBSD)
 
+在 :ref:`alpine_linux` 上 ``swappy`` 位于 ``edge/testing`` 仓库，所以为了系统稳定，在稳定版中不建议混用 ``testing`` 源，所以采用 ``satty`` 替代:
+
+.. literalinclude:: sway_screenshot/install_on_alpine
+   :caption: 安装截屏需要的软件包(alpine linux)
+
 - 创建 ``~/bin/screenshot.sh`` 脚本(注意需要通过 ``chmod +x ~/bin/acreenshot.sh`` 设置可执行属性):
 
 .. literalinclude:: sway_screenshot/screenshot.sh

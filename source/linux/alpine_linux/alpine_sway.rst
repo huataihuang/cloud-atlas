@@ -262,11 +262,13 @@ alpine linux 提供了2个 ``Noto Sans CJK（思源黑体）`` 字体软件包: 
 
    不过更简单的方法是从其他相似环境中复制配置，例如 :ref:`freebsd_chinese` 我采用从 :ref:`arch_linux` 上复制已经通过 ``fcitx5-configtool`` 配置好的配置文件(同样采用 ``fcitx5-rime`` ): :download:`fcitx5.tar.gz <../../_static/freebsd/desktop/fcitx5.tar.gz>`
 
-- 配置 ``~/.profile`` (参考 :ref:`gentoo_kde_fcitx` )
+- 配置 ``~/.profile`` (参考 :ref:`gentoo_kde_fcitx` ，实际配置采用了 :ref:`alpine_sway_mba11_late_2010` )
 
-.. literalinclude:: alpine_sway/profile
+.. literalinclude:: alpine_sway_mba11_late_2010/profile_sway
    :caption: 添加fcitx配置
    :emphasize-lines: 3,4,5,8
+
+
 
 这里配置和我在 :ref:`freebsd_sway` 中有点不同，不过验证是正常工作的，完整配置如下( :ref:`mba11_late_2010` ):
 

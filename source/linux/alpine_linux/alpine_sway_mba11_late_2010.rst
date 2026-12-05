@@ -333,7 +333,11 @@ fcitx5中文输入法
 
 .. literalinclude:: alpine_sway_mba11_late_2010/profile_sway
    :caption: 添加fcitx配置
-   :emphasize-lines: 9-11,14
+
+- 配置 ``~/.ashrc`` (参考 :ref:`alpine_profile_env` )
+
+.. literalinclude:: alpine_sway_mba11_late_2010/ashrc
+   :caption: 设置alias
 
 - 修订 ``~/.config/sway/config`` :
 
