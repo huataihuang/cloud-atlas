@@ -12,6 +12,8 @@ Forgejo(轻量级自托管Git Web服务)
    forgejo_deploy_plan.rst
    forgejo_in_podman_rootless.rst
    forgejo_on_freebsd.rst
+   forgejo_proxy.rst
+   migrate_github_to_forgejo.rst
 
 .. only::  subproject and html
 

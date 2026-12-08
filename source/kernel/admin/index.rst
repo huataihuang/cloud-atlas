@@ -10,6 +10,7 @@ Linux内核管理
    device_mapper.rst
    initramfs.rst
    dkms.rst
+   dkms_build_module.rst
    dracut.rst
 
 .. only::  subproject and html

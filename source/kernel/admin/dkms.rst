@@ -17,6 +17,11 @@
 
    pacman -S dkms
 
+- 在 :ref:`debian` / :ref:`ubuntu_linux` 上安装 ``dkms`` 软件包和编译依赖:
+
+.. literalinclude:: dkms/apt_install
+   :caption: :ref:`apt` 安装 ``dkms`` 软件包和编译依赖
+
 升级
 =====
 

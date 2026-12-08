@@ -16,3 +16,7 @@ shadowsocks-libev
 
    我改为使用 :ref:`shadowsocks-rust`
 
+在 :ref:`alpine_linux` 目前可以使用 ``ss-local`` 快速建立一个轻量级的代理服务:
+
+.. literalinclude:: shadowsocks-libev/ss-local
+   :caption: 快速构建ss

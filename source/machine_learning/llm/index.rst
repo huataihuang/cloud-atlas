@@ -12,6 +12,7 @@ LLM 大型语言模型
    llama/index
    llama.cpp/index
    vllm/index
+   sglang/index
    ipex-llm/index
    ollama/index
    unsloth/index

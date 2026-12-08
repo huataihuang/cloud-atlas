@@ -18,6 +18,7 @@ podman
    podman_storage.rst
    podman_proxy.rst
    podman_rootless_volumes.rst
+   podman_compose_update_image.rst
    buildah.rst
    skopeo.rst
    images/index
