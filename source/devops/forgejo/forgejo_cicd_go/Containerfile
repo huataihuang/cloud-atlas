@@ -1,0 +1,27 @@
+# 第一阶段：临时 Go 编译容器
+FROM docker.io/library/golang:1.23-alpine AS builder
+WORKDIR /src
+
+# 如需加速依赖下载可开启国内代理
+ENV GOPROXY=https://goproxy.cn,direct
+
+COPY go.mod ./
+RUN go mod download
+
+COPY . .
+
+# 在容器内执行单元测试（失败则直接终止构建）
+RUN go test -v ./...
+
+# 在容器内静态编译极简二进制文件
+RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -ldflags="-s -w" -o /out/hello-go .
+
+# 第二阶段：极简生产运行镜像
+FROM docker.io/library/alpine:latest
+WORKDIR /app
+
+COPY --from=builder /out/hello-go /app/hello-go
+
+EXPOSE 8080
+CMD ["/app/hello-go"]
+
