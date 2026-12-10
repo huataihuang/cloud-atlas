@@ -11,6 +11,7 @@ Linux NVMe
    u2_m2.rst
    samsung_pm9a1.rst
    samsung_pm9a1_rtl9210b.rst
+   update_samsung_pm9a1_firmware_on_linux.rst
    update_samsung_pm9a1_firmware.rst
    update_samsung_pm9a1_firmware_on_winpe.rst
    update_pm9a1_firmware_by_samsung_ssd_toolkit.rst

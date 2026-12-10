@@ -1,0 +1,40 @@
+name: Zero-NodeJS Containerized CI/CD
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-test-deploy:
+    runs-on: self-hosted
+    steps:
+      - name: Checkout code via native git
+      # 目前暂用本地回环地址 127.0.0.1:3000 来去，后续配置好Caddy后改回 "https://x-access-token:${{ github.token }}@git.cloud-atlas.internal/${GITHUB_REPOSITORY}.git" .
+        run: |
+          rm -rf ./* .[!.]* 2>/dev/null || true
+          git clone --depth=1 --branch "${GITHUB_REF_NAME}" \
+            "http://x-access-token:${{ github.token }}@127.0.0.1:3000/${GITHUB_REPOSITORY}.git" .
+
+      - name: Test, build and package image with Podman
+        run: |
+          podman build \
+            -t localhost/hello-go:${GITHUB_SHA} \
+            -t localhost/hello-go:latest \
+            -f Containerfile .
+
+      - name: Deploy and restart running container
+        run: |
+          podman rm -f hello-go-app || true
+          podman run -d \
+            --name hello-go-app \
+            --restart always \
+            -p 8080:8080 \
+            localhost/hello-go:latest
+
+      - name: Health check & cleanup dangling images
+        run: |
+          sleep 2
+          curl -f http://127.0.0.1:8080
+          podman image prune -f
+

@@ -1,8 +1,8 @@
 .. _update_pm9a1_firmware_by_samsung_ssd_toolkit:
 
-============================================================
-使用Samsung SSD Toolkit for Data center更新PM9A1 firmware
-============================================================
+===================================================================
+(失败)使用Samsung SSD Toolkit for Data center更新PM9A1 firmware
+===================================================================
 
 `三星半导体官方工具下载 <https://semiconductor.samsung.com/consumer-storage/support/tools/>`_ 提供 Samsung SSD Toolkit for Data center ，可以看到版本有两个: 2.1 和 3.0，分别提供Windows和Linux版本
 
