@@ -1,0 +1,31 @@
+services:
+  # 1. Ollama 服务
+  ollama:
+    image: docker.io/ollama/ollama:latest
+    container_name: ollama
+    restart: always
+    ports:
+      - "0.0.0.0:11434:11434"
+    volumes:
+      - /home/admin/podman/ollama_data:/root/.ollama
+    environment:
+      - OLLAMA_HOST=0.0.0.0
+      - OLLAMA_FLASH_ATTENTION=1
+      - OLLAMA_KV_CACHE_TYPE=q8_0
+      - OLLAMA_SCHED_SPREAD=1
+      - OLLAMA_NUM_PARALLEL=1
+      - OLLAMA_MAX_LOADED_MODELS=1
+      - OLLAMA_KEEP_ALIVE=24h
+      # 仅暴露前两张卡（0, 1）
+      - NVIDIA_VISIBLE_DEVICES=0,1
+      - CUDA_VISIBLE_DEVICES=0,1
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              # 仅使用前两张卡
+              device_ids: ["0", "1"]
+              capabilities: [gpu]
+    networks:
+      - ai-network

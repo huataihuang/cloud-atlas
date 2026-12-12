@@ -58,3 +58,7 @@ Podman compose更新容器镜像
 
 - **关键操作** 对比运行的容器实际镜像和下载的镜像(需要对比镜像值)
 
+- 最后清理掉旧镜像
+
+.. literalinclude:: podman_compose_update_image/prune
+   :caption: 清理旧镜像

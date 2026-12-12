@@ -10,6 +10,7 @@ NVIDIA CUDA
    install_nvidia_cuda.rst
    install_cuda_ubuntu.rst
    cuda_oom.rst
+   gpudirect_rdma/index
 
 .. only::  subproject and html
 

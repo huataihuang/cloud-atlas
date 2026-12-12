@@ -4,8 +4,10 @@
 OpenCore采用macOS Installer安装
 ===================================
 
-下载
-======
+.. _mist:
+
+使用MIST下载macOS Installer
+=============================
 
 `MIST - macOS Installer Super Tool <https://github.com/ninxsoft/mist-cli>`_ 是一个Mac命令行工具，专用于自动下载macOS Firmware/Installer。
 

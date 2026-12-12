@@ -12,6 +12,7 @@ Network
    bird/index
    cisco/index
    mikrotik/index
+   mellanox/index
    packet_analysis/index
    p2p/index
    kcp/index

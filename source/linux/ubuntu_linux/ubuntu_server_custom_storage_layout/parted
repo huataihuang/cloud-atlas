@@ -1,0 +1,28 @@
+# 1. 创建全新的 GPT 分区表
+parted -s /dev/nvme0n1 mklabel gpt
+
+# 2. Partition 1: 256MiB EFI 系统分区 (1MiB -> 257MiB)
+parted -s /dev/nvme0n1 mkpart primary fat32 1MiB 257MiB
+parted -s /dev/nvme0n1 set 1 esp on
+mkfs.fat -F 32 /dev/nvme0n1p1
+
+# 3. Partition 2: 1GiB /boot 分区 (257MiB -> 1281MiB)，使用 ext4
+parted -s /dev/nvme0n1 mkpart primary ext4 257MiB 1281MiB
+mkfs.ext4 -F -L boot /dev/nvme0n1p2
+
+# 4. Partition 3: 254.75GiB LVM 物理卷 (1281MiB -> 262144MiB，合计精确 256GiB)
+parted -s /dev/nvme0n1 mkpart primary 1281MiB 262144MiB
+parted -s /dev/nvme0n1 set 3 lvm on
+
+# 5. 创建 LVM 卷组与根逻辑卷
+pvcreate -ff -y /dev/nvme0n1p3
+vgcreate ubuntu-vg /dev/nvme0n1p3
+lvcreate -l 100%FREE -n ubuntu-lv ubuntu-vg
+
+# 6. 将根逻辑卷格式化为 XFS（默认已开启 ftype=1, crc=1, reflink=1）
+mkfs.xfs -f -L root /dev/ubuntu-vg/ubuntu-lv
+
+# 7. 刷新设备节点
+partprobe /dev/nvme0n1
+udevadm settle
+

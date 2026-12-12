@@ -15,6 +15,10 @@ Ubuntu Server
 
 最小化安装对于运行云计算平台OpenStack，以及兼顾一些日常工作已经足够。没有必要完整安装大量的应用软件。
 
+.. note::
+
+   Ubuntu Server安装默认使用整个磁盘进行格式化并创建 :ref:`linux_lvm` 来安装，和我的规划不符(我计划将大部分磁盘用于后续部署 :ref:`ceph` )，所以我采用 :ref:`ubuntu_server_custom_storage_layout`
+
 软件包和shell
 -----------------
 
