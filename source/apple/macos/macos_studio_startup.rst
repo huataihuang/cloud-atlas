@@ -1,8 +1,8 @@
 .. _macos_studio_startup:
 
-=================
-macOS工作室起步
-=================
+============================
+macOS工作室起步(2026年之前)
+============================
 
 在日常工作中使用的笔记本是MacBook Pro，性能非常卓越的笔记本，虽然我在 :ref:`introduce_my_studio` 使用了旧款MacBook Pro采用 :ref:`kvm_nested_virtual` 来构建与计算集群，Host主机使用的操作系统是Linux ( :ref:`linux` ) ，但是作为图形桌面系统， 即使如 :ref:`ubuntu_desktop`  和 :ref:`archlinux_on_mbp` 依然缺乏必要的商用软件，导致我花费了太多时间精力在模拟Windows和Android上，仅仅是为了通过 :ref:`wine` 或者 :ref:`anbox` 运行一个钉钉即时通讯工具。
 

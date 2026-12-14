@@ -10,6 +10,7 @@ Rust
    intro_rust.rst
    rust_startup.rst
    mise.rst
+   mise_macos_dev.rst
 
 .. only::  subproject and html
 

@@ -28,8 +28,9 @@ macOS
    adobe_flash.rst
    introduce_macos_studio.rst
    macos_studio_startup.rst
-   macos_studio.rst
    macos_studio_as_chromebook.rst
+   macos_studio.rst
+   macos_studio_202612.rst
    macos_share_file.rst
    macos_linux_locale_align.rst
    homebrew.rst

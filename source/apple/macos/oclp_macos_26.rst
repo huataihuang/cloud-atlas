@@ -4,22 +4,16 @@
 使用OCLP(OpenCore Legacy Patcher)安装macOS 26
 ==============================================
 
-我在 :ref:`oclp_macos` 默认能够从OCLP的 ``Create macOS Installer`` 选项中安装 ``macOS 15 Sequoia`` ，但是没有最新的 ``macOS 26 Tahoe`` 。
+.. note::
 
-我想尝试一下是否能够强制安装 macOS 26，所以改为如下方式:
+   必须使用 ``OCLP`` 3.0 以上版本才能安装macOS 26(官方relese明确支持macOS 26)，我之前尝试使用旧版本 ``OCLP`` 2.5.1发现Patcher中没有列出mcaOS 26，我强制通过 :ref:`mist` 下载了macOS Installer 26.7.3来绕过OCLP限制，虽然能够创建安装U盘，但是实际安装过程启动后卡死。
+
+   所以必须先升级到 ``OpenCore-Patcher`` 3.0.0以上(我使用最新发布的 ``3.0.0-rc5`` ，然后通过新版 ``Create macOS Installer`` 才能找到支持的 ``macOS 26 Tahoe`` 版本创建安装U盘。
 
 准备工作
 =========
 
-- :ref:`mist`
-
-.. literalinclude:: oclp_macos_26/mist_download
-   :caption: 使用MIST下载macOS Installer 26.7.3
-
-我发现 OCLP 在寻找本机已经下载的Instatller时，只会在 ``/Applications/`` 目录下寻找，所以把下载的Installer移动到 ``/Applications/`` 目录下:
-
-.. literalinclude:: oclp_macos_26/mv_installer
-   :caption: 把下载的Installer移动到 ``/Applications/`` 目录下
+- 全新安装或升级到新版OCLP( 3.0.0 版本及以上): 我的实践是运行下载好的 ``3.0.0-rc.5`` 的 OpenCore-Patcher.pkg，它会自动替换掉 ``/Applications`` 下的 ``2.5.1`` 旧版应用。
 
 制作安装U盘
 ==============
@@ -65,6 +59,12 @@
 - 完成以后会提示 "Reboot to apply?" ，如果立即安装就点 "Reboot" ，否则点 "Ignore" 则结束OpenCore安装操作(可以暂时不操作，等下次用这个U盘启动进行安装)
 
 .. figure:: ../../_static/apple/macos/finish.png
+
+.. note::
+
+   为加快系统重启后安装OCLP应用，建议将前面下载的 ``OpenCore-Patcher.pkg`` （3.0.0-rc.5 版本）直接复制到 U 盘安装程序以外的空白空间。这样初次安装完macOS 26系统后，就可以立即安装OLCP工具。
+
+   另外，首次安装后会需要联网(匹配本地资源)打补丁，但是实际访问的服务被防火墙长城阻塞，所以建议准备一个 :ref:`shadowrocket_ss` 通过 :ref:`shadowsocks` 建立好梯子，避免安装失败。
 
 启动与安装
 ============
