@@ -35,7 +35,7 @@ tmux意思是 ``terminal multiplexer`` (终端多路器) ，它的功能是在�
 .. literalinclude:: tmux/build_tmux
    :caption: 源代码编译安装tmux
 
-- 在macOS平台著名的终端应用 iTerm2 就集成了tmux
+- 在macOS平台著名的终端应用 iTerm2 可以 :ref:`iterm2_tmux`
 
 使用tmux
 ==========

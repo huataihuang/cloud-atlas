@@ -11,6 +11,8 @@ Rust
    rust_startup.rst
    mise.rst
    mise_macos_dev.rst
+   mise_venv.rst
+   mise_tools.rst
 
 .. only::  subproject and html
 

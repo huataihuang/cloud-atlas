@@ -9,6 +9,7 @@ Shadowssocks(SS)
 
    intro_shadowsocks.rst
    shadowrocket_ss.rst
+   shadowrocket_proxy_share.rst
    shadowsocks-libev.rst
    shadowsocks-rust.rst
    sing-box.rst

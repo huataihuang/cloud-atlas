@@ -4,6 +4,10 @@
 VLC播放蓝光
 =====================
 
+.. note::
+
+   针对 :ref:`mbp15_late_2013` 古老的硬件，采用轻量级 :ref:``
+
 `VLC media player <https://www.videolan.org/vlc/>`_ 是最主流的开源媒体播放器。事实上，大多数媒体播放器都是VLC media player的再包装，增加了一些开源依法不能内置的解码库和密钥。
 
 对于VLC上播放Blu-ray光盘或Blu-ray ISO文件、文件夹，默认智能播放非DRM保护的蓝光内容(自制的Blu-ray光盘)。对于商业Blu-ray电影，也就是市场上购买的大多数蓝光光盘都受AACS(高级访问内容系统)，BD+还有CINAVIA的保护。这样，要再VLC上播放蓝光，需要一些解码库和密钥数据库。

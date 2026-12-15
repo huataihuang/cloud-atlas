@@ -1,14 +1,14 @@
 .. _nvim_lightweight_ide:
 
 ============================
-NeoVim轻量级IDE(我的选择)
+NeoVim轻量级IDE
 ============================
 
 .. note::
 
    我曾经花费了大量时间来参考网上文章配置vim和nvim，但是一则浪费时间，二则随着时间推移各种配置方法层出不穷且很容易过时。所以现在采用AI自动生成配置，避免浪费精力，集中注意力在真正的开发工作上。
 
-   **这是我目前使用的最佳实践**
+   :strike:`这是我目前使用的最佳实践` 现在在gemini的建议下，进一步精简为 :ref:`macos_nvim_lightweight_ide`
 
 nvim配置采用了 :ref:`lua` 编写的 ``init.lua`` ，是标准的Neovim插件管理逻辑(通过 :ref:`lazy.nvim` )，所以并不强依赖于特定的Linux系统发行版，可以在不同的Linux系统、 :ref:`macos` 和 :ref:`freebsd` 通用。
 

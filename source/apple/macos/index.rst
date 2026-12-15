@@ -31,6 +31,7 @@ macOS
    macos_studio_as_chromebook.rst
    macos_studio.rst
    macos_studio_202612.rst
+   macos_cog_music_player.rst
    macos_share_file.rst
    macos_linux_locale_align.rst
    homebrew.rst
@@ -49,6 +50,7 @@ macOS
    monitorcontrol.rst
    missing_xcrun.rst
    vim_tmux_iterm_zsh.rst
+   iterm2_tmux.rst
    macos_nvim_alias.rst
    macos_nfs.rst
    macos_nfs4.rst
@@ -59,9 +61,12 @@ macOS
    macos_synergy.rst
    macos_user_account_cmd.rst
    macos_filesystem.rst
+   macos_caffeinate.rst
    apfs/index
    extfs.rst
+   pioneer_bdr-xs07ts_bluray_burner.rst
    vlc_play_bluray.rst
+   makemkv.rst
    macos_recovery.rst
    reset_mac.rst
    fix_macbook_stuck_shift.rst

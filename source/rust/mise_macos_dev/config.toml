@@ -1,0 +1,57 @@
+[settings]
+experimental = true
+# 仅允许 Ruby 源码编译，其他语言依然强制走预编译二进制包
+ruby.compile = true
+python.compile = false
+jobs = 2
+env_file = ".env"
+
+[env]
+# 1. 跳过 Ruby 文档生成（--disable-install-doc），编译速度提升约 40% 且省空间
+# 2. 强制 ruby-build 自动下载并静态编译自带的 openssl/libyaml，摆脱 Homebrew 依赖
+RUBY_BUILD_VENDOR_OPENSSL = "1"
+RUBY_BUILD_MAKE_OPTS = "-j 4"
+RUBY_CONFIGURE_OPTS = "--disable-install-doc --with-libyaml-dir={{env.HOME}}/.local/share/mise/installs/http-libyaml/0.2.7/dist"
+
+# 路径收敛配置
+GOPATH = "{{env.HOME}}/.local/share/go"
+CARGO_HOME = "{{env.HOME}}/.local/share/cargo"
+RUSTUP_HOME = "{{env.HOME}}/.local/share/rustup"
+_.path = [
+  "{{env.HOME}}/.local/bin",
+  "{{env.HOME}}/.local/share/go/bin",
+  "{{env.HOME}}/.local/share/cargo/bin",
+]
+
+[tools]
+# 前置编译依赖: 使用官方 Release 正式归档包（自带生成好的 configure 脚本，无需 autoconf），并剥离顶层目录
+"http:libyaml" = { version = "0.2.7", url = "https://github.com/yaml/libyaml/releases/download/0.2.7/yaml-0.2.7.tar.gz", postinstall = 'cd "$MISE_TOOL_INSTALL_PATH/" && find . \( -name "Makefile.in" -o -name "config.h.in" \) -exec touch {} + && ./configure --prefix="$MISE_TOOL_INSTALL_PATH/dist" && make -j 4 && make install' }
+uv = "latest"
+
+# 核心编辑器和终端工具
+neovim = "stable"
+tmux = "latest"
+lsd = "latest"
+
+# 核心编程语言运行时
+rust = { version = "stable", components = "rust-analyzer,clippy,rustfmt" }
+go = "latest"
+python = "3.14"
+node = "lts"
+ruby = "4.0"
+
+# 现代 CLI 基础工具
+ripgrep = "latest"
+fd = "latest"
+fzf = "latest"
+jq = "latest"
+tree-sitter = "latest"
+
+# 全语言 LSP 与格式化工具
+"go:golang.org/x/tools/gopls" = "latest"
+"pipx:pyright" = "latest"
+ruff = "latest"
+"npm:typescript" = "latest"
+"npm:typescript-language-server" = "latest"
+"gem:ruby-lsp" = "latest"
+

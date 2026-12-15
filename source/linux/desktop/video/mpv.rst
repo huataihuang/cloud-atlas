@@ -26,3 +26,4 @@ GUI
 ======
 
 - `mpv FAQ <https://github.com/mpv-player/mpv/wiki/FAQ>`_
+- gemini

@@ -64,7 +64,7 @@ Docker compose配置
 - 初始化配置选项会写入 ``/var/lib/gitea/custom/conf/app.ini``
 
   - 为了方便注册一个系统管理员(admin)，所以初始配置先允许用户自己注册
-　- 在Forgejo中， **第一个注册的用户会自动成为管理员(admin)** (注册并登录后，查看右上角头像下拉菜单，如果能看到 Site Administration（管理后台），说明该账号已自动获得管理员权限。)
+  - 在Forgejo中， **第一个注册的用户会自动成为管理员(admin)** (注册并登录后，查看右上角头像下拉菜单，如果能看到 Site Administration（管理后台），说明该账号已自动获得管理员权限。)
 
 - 在完成首个用户注册之后，对于自己独立使用的网站，可以关闭注册功能: 修改 ``/var/lib/gitea/custom/conf/app.ini`` 配置:
 

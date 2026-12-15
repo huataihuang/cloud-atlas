@@ -22,3 +22,13 @@ Forgejo部署规划
    :file: forgejo_deploy_plan/forgejo_plan.csv
    :widths: 10,45,45
    :header-rows: 1
+
+标准 GitOps / CI/CD 流水线闭环
+===============================
+
+开发环境采用 :ref:`macos_studio_202612` 精简化 :ref:`mise_macos_dev` :
+
+- **本地开发与静态检查** : 在 :ref:`mbp15_late_2013` 采用 :ref:`nvim` + :ref:`mise` 环境完成代码开发、单元测试和格式化(如 ``cargo test`` 、 ``go test`` 、 ``pytest`` )
+- **推送触发** : 执行 ``git push`` 推送代码或打 ``Tag`` 到 Forgejo 仓库
+- **CI 构建与镜像发布** : ``Forgejo Runner`` 在 Linux 服务器上拉起多阶段构建( ``Multi-stage Containerfile`` )，编译出纯静态或精简的生产镜像，推送到内置的 ``Forgejo Packages`` (OCI 镜像仓库)
+- **CD 自动化部署** : 开发分支（ ``dev`` / ``main`` ）自动部署到测试环境（ ``Staging`` ），语义化版本标签（ ``v*.*.*`` ）触发生产环境（ ``Production`` ）更新，完整复刻标准互联网发布流程。

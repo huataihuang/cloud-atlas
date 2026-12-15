@@ -21,7 +21,7 @@ HTTP/HTTPS proxy
 
    解决的方法是独立编译 :ref:`git-openssl`
 
-- 配置 ``git`` 使用socks5代理:
+- 配置 ``git`` 使用socks5代理( :ref:`shadowrocket_proxy_share` ):
 
 .. literalinclude:: git_proxy/git_config_http.proxy_socks5
    :language: bash
