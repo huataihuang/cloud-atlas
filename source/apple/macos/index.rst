@@ -13,6 +13,9 @@ macOS
    mba11_late_2010_replace_keyboard.rst
    mba13_early_2014.rst
    mbp15_late_2013.rst
+   mbp15_late_2013_minidp.rst
+   aoc_u28p2g6b.rst
+   mbp15_late_2013_screen_resolution.rst
    mbp15_2018.rst
    mac_mini_2024.rst
    mac_mini_m5.rst

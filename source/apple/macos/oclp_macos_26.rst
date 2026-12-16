@@ -180,3 +180,5 @@ OCLP 与系统底层调优
 
 .. literalinclude:: oclp_macos_26/restore
    :caption: 恢复 macOS 26 默认外观
+
+另外，在 :ref:`mbp15_late_2013` 使用 macOS Mojave 及更高版本会存在 :ref:`mbp15_late_2013_screen_resolution` 受到macOS **移除了针对 LCD 屏幕红绿蓝子像素的独立渲染优化，全部改用灰度抗锯齿（Grayscale Antialiasing）** 影响，字体清晰度有所下降。
