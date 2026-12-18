@@ -8,6 +8,10 @@ Astro文档
    :maxdepth: 1
 
    intro_astro.rst
+   astro_principle.rst
+   astro_startup.rst
+   astro_blog.rst
+   astro_project_structure.rst
 
 .. only::  subproject and html
 

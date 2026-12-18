@@ -60,6 +60,7 @@ macOS
    macos_nfs3.rst
    restore_launchpad.rst
    macos_ftdi_serial.rst
+   macos_ls.rst
    macos_vnc.rst
    macos_synergy.rst
    macos_user_account_cmd.rst
@@ -81,6 +82,7 @@ macOS
    macos_spoken_content.rst
    oclp_macos.rst
    oclp_macos_26.rst
+   oclp_macos_26_upgrade.rst
    oclp_macos_clear_silent_update.rst
    oclp_macos_firefox.rst
    time_make_html.rst

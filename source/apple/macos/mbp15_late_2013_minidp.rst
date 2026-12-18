@@ -7,7 +7,16 @@ MacBook Pro 15" Late 2013 Mini DisplayPort
 :ref:`oclp_macos_26` 我发现外接显示器有如下现象:
 
 - 使用 ``HDMI`` 接口连接 :ref:`aoc_u28p2g6b` 有显示输出，但是只有30Hz刷新率
+
+.. figure:: ../../_static/apple/macos/mbp15_2013_hdmi_30hz.png
+
+   HDMI接口输出显示只有30Hz刷新率
+
 - 使用 :ref:`thunderbolt` 接口，则靠近电源接口的mDP能检测到显示器但是无显示，而靠近USB接口的mDP则根本检测不到显示器
+
+.. figure:: ../../_static/apple/macos/mbp15_2013_thunderbolt_no_output.png
+
+   :ref:`thunderbolt` 接口检测到显示器但实际无输出
 
 分析排查
 ==========

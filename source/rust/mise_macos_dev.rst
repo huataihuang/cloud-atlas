@@ -31,6 +31,9 @@ mise构建macOS开发环境
 
 - 当前最推荐新项目和日常开发使用的 Python 版本是 Python 3.14(2025 年 10 月发布，2026年处于活跃 Bug 修复期)
 - 当前最推荐新项目和日常开发使用的是 Ruby 4.0(2025 年 12 月发布，2026年处于正常维护阶段)
+- LSP
+
+  - ``"npm:@astrojs/language-server" = "latest"`` 是为 :ref:`astro_startup` 添加LSP ``astro-ls`` ；注意，需要同步修订 :ref:`macos_nvim_lightweight_ide` 中nvim的 ``init.lua`` 配置，增加 ``"astro"`` LSP配置以及 ``nvim-treesitter`` 的 ``ensure_installed`` 配置
 
 结合nvim
 ============

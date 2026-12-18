@@ -106,7 +106,8 @@ lazy.setup({
       ts_configs.setup({
         ensure_installed = {
           "c", "cpp", "rust", "go", "gomod", "python", "ruby",
-          "javascript", "typescript", "markdown", "markdown_inline",
+          "javascript", "typescript", "astro", "html", "css",
+          "markdown", "markdown_inline",
           "bash", "lua", "dockerfile", "yaml", "toml", "json"
         },
         highlight = { enable = true }, -- 开启基于语法树的精准高亮
@@ -200,6 +201,7 @@ local servers = {
   "pyright",       -- Python 类型推导与补全
   "ruff",          -- Python 极速代码规范检查与格式化
   "ts_ls",         -- JavaScript / TypeScript
+  "astro",         -- Astro 组件高亮、智能缩进与补全
   "ruby_lsp",      -- Ruby 4.0（Shopify 官方高速 LSP，替代较慢的 solargraph）
   "clangd",        -- C / C++（调用苹果 CLT 原生 /usr/bin/clangd）
 }
