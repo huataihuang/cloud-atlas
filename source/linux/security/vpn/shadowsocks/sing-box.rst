@@ -4,6 +4,8 @@
 sing-box
 ===================
 
+`sing-box (SagerNet) <https://sing-box.sagernet.org/>`_ 开发的跨平台(Linux/macOS/Windows/Android/FreeBSD) Proxy客户端，在Android平台软件包是 ``SFA-1.14.10-arm64-v8a.apk``
+
 安装
 ======
 

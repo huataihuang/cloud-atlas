@@ -27,6 +27,7 @@ ssh服务
    ssh_enhance_setup.rst
    openssh_2fa.rst
    dropbear.rst
+   mosh.rst
    
 .. only::  subproject and html
 
