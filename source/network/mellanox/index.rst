@@ -9,6 +9,7 @@ Mellanox 网络
 
    intro_mellanox.rst
    connectx_4_lx.rst
+   test_connectx_4_lx.rst
 
 .. only::  subproject and html
 

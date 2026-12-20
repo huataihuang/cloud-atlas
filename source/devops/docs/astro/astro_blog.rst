@@ -135,6 +135,21 @@ css变量
 
 Astro 的 ``<style>`` 标签还可以使用 ``define:vars={ {...} }`` 指令引用 ``frontmatter`` 中的任何变量。你可以在代码围栏中定义变量，然后在样式标签中将其用作 CSS 变量使用。
 
+- "全局样式"
+
+Astro 组件
+============
+
+``src/components/`` 目录 来容纳 ``.astro 文件`` ，它们会被用来生成 HTML 代码，但不会成为网站上的新页面。
+
+.. literalinclude:: astro_blog/Navigation.astro
+   :caption: ``src/components/Navigation.astro``
+
+然后在页面，例如 ``index.astro`` 中引用这个组件
+
+.. literalinclude:: astro_blog/index_navigation.astro
+   :caption: 在 ``index.astro`` 中引用组件
+
 参考
 ======
 
