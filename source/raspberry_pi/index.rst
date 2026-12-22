@@ -27,6 +27,7 @@ Raspberry Pi
    pi_cluster/index
    android/index
    machine_learning/index
+   macos/index
 
 .. only::  subproject and html
 

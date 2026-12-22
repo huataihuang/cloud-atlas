@@ -85,6 +85,7 @@ macOS
    oclp_macos_26_upgrade.rst
    oclp_macos_clear_silent_update.rst
    oclp_macos_firefox.rst
+   unixnu_macos_ios_on_non-apple_arm.rst
    time_make_html.rst
 
 .. only::  subproject and html

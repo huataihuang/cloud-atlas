@@ -12,6 +12,7 @@
    intel_c422.rst
    intel_c246.rst
    nasse_c246.rst
+   supermicro_x10sdv.rst
    above_4g_decoding.rst
    intel_i226-v_ethernet.rst
    dimm_ram.rst
