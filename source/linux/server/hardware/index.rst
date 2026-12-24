@@ -16,6 +16,7 @@
    lackpack.rst
    dell/index
    hpe/index
+   lenovo/index
    fanless/index
    chipset/index
    storage/index

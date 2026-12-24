@@ -83,6 +83,10 @@ Dortania 团队将苹果官方的 KDK 同步到了 GitHub 仓库 `dortania/KdkSu
 
 由于我安装的是 macOS 26.7.3 (25G342)，所以下载的是 ``Kernel_Debug_Kit_26.7.3_build_25G342.dmg``
 
+.. note::
+
+   Dortania同步苹果官方KDK可能有一个时间差，我在升级macOS 26.7.5(25G450)时发现比苹果发布macOS 26.7.5大约慢了一天，所以可能需要等待一下才能正确升级。
+
 启动与安装
 ============
 

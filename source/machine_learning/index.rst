@@ -37,6 +37,7 @@ Machine Learning
    codellama/index
    deepseek/index
    qwen/index
+   mistral/index
    comfyui/index
    freebsd/index
    apple_silicon/index

@@ -12,6 +12,7 @@
    3d_printer_experience.rst
    3d_printing_camera/index
    3d_printing_drone/index
+   3d_printing_lab_rax/index
 
 .. only::  subproject and html
 
