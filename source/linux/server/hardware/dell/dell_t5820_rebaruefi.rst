@@ -6,21 +6,21 @@ Dell T5820通过ReBarUEFI工具强制修改BAR
 
 Dell T5820这款早期工作站的主板有一个巨大缺陷是不支持 :ref:`tesla_a2` 和 :ref:`amd_mi50` 这样的服务器GPU计算卡的大规格BAR，导致无法启动主机。我在反复折腾 :ref:`amd_mi50_change_vbios_bar_size` 失败之后，gemini终于推荐了使用开源工具 `xCuri0/ReBarUEFI <https://github.com/xCuri0/ReBarUEFI>`_ 来为主板BIOS注入一个 UEFI 驱动（DXE Driver），这样可以将显卡的 BAR 强制限制在 256MB、512MB 或 1GB，即使显卡固件请求32GB，主板也只会给他分配一个小窗口，从而允许顺利开机。
 
-.. warning::
+.. note::
 
-   本文在Dell T5820上实践没有成功，即使我从源代码编译 :ref:`dell_t5820_rebaruefi_again` 也失败了。我尝试 :ref:`dell_t5820_smbbus_tape_mod_rebar` 也失败了...
-
-   但是峰回路转，我最终发现，原来 :ref:`dell_t5820_mainboard` 存在 **两代产品** ，只有二代硬件才 **官方 BIOS 内置了完善的 Above 4G Decoding 机制** ，才能在开机POST阶段支持 :ref:`tesla_a2` 和 :ref:`amd_mi50` PCIe Memory Base Address 资源分配，可以直接顺利点亮机器并进入系统。
-
-   **本文仅提供一个ReBarUEFI的思路和方法参考** ，实际解决 :ref:`dell_t5820_gpu` 问题的唯一方法是 **更换T5820二代主板**
+   我在调研 :ref:`dell_t7920` 时，搜索到真正解决Dell工作站使用数据中心卡的解决方法: :ref:`dell_t5820_high_mmio` 。这是Dell工作站的"通病"(限制)，隐藏了BIOS的配置选项导致无法使用现代Large BAR的显卡或数据中心卡。并且由于主板起用了Intel的Secure Guard，无法使用第三方修订的BIOS（也就是本文ReBarUEFI修改的BIOS无法启动主机）。
 
 .. note::
 
-   和AI对话就像即时战略游戏中的无尽地图，通过不断的排列组合试探，才能在某一个瞬间触发发现新大陆!!!
+   本文在Dell T5820上实践没有成功，即使我从源代码编译 :ref:`dell_t5820_rebaruefi_again` 也失败了。我尝试 :ref:`dell_t5820_smbbus_tape_mod_rebar` 也失败了...
+
+   :strike:`但是峰回路转，我最终发现，原来Dell T5820有两代产品 ，只有二代硬件才官方 BIOS 内置了完善的 Above 4G Decoding 机制，才能在开机POST阶段支持 AMD MI50 PCIe Memory Base Address 资源分配，可以直接顺利点亮机器并进入系统。` **我搞错了** 真正原因是 :ref:`amd_mi50_flash_vbios` 后，提供了一个"标准显示初始化/UEFI 支持"，使得T5820能够将它作为一块普通显卡来使用。进入操作系统检查就可以发现，此时V420 Pro(MI50)并没有使用LargeBAR，而是使用了传统显卡的Small BAR。
+
+   **本文仅提供一个ReBarUEFI的思路和方法参考** ，实际解决 :ref:`dell_t5820_gpu` 问题的唯一方法是 :ref:`dell_t5820_high_mmio`
 
 .. warning::
 
-   由于 :ref:`dell_t5820` 对BIOS写入有签名保护，所以自制的BIOS是无法直接刷入主机BIOS的，需要采用 :ref:`external_eeprom_flasher` 绕过主板上的PRR(写保护寄存器)
+   由于 :ref:`dell_t5820` 对BIOS写入有签名保护，所以自制的BIOS是无法直接刷入主机BIOS的，需要采用 :ref:`external_eeprom_flasher` 绕过主板上的PRR(写保护寄存器)。但是，主板的Intel Secure Guard无法绕过，实际上自制的BIOS没有官方签名，无法启动主机。
 
 分析
 =======

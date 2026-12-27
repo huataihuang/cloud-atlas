@@ -69,6 +69,8 @@ macOS
    apfs/index
    extfs.rst
    pioneer_bdr-xs07ts_bluray_burner.rst
+   bdr_backup.rst
+   bdr_backup_par2.rst
    vlc_play_bluray.rst
    makemkv.rst
    macos_recovery.rst

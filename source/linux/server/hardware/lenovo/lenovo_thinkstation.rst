@@ -82,7 +82,7 @@ ThinkStation 迷你工作站
 - 最值得玩的特性：隐藏的 PCIe 插槽（万兆网卡 / AI 卡）
 
   - 与普通消费级迷你主机（ThinkCentre M720q/M920q 同模具）一脉相承，P330/P340/P350/P360/P3 Tiny 主板内部都有一个 PCIe x8/x4 槽位（需配合专用转接卡 Riser Card）。
-  - 这意味着可以不插亮机显卡，而是插一张 :ref:`connectx_4_lx.rst` （双口 25GbE SFP28）或 Intel X710/I350 多网口卡，将 3~4 台 Tiny 组成高速 RoCEv2/ :ref:`ceph` 或 :ref:`kubernetes` 节点；或者直接插一张 NVIDIA RTX A400/A1000 做轻量推理节点。
+  - 这意味着可以不插亮机显卡，而是插一张 :ref:`connectx_4_lx` （双口 25GbE SFP28）或 Intel X710/I350 多网口卡，将 3~4 台 Tiny 组成高速 RoCEv2/ :ref:`ceph` 或 :ref:`kubernetes` 节点；或者直接插一张 NVIDIA RTX A400/A1000 做轻量推理节点。
 
 - 性价比选型思路:
 

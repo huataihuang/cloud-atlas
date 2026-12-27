@@ -11,6 +11,7 @@ Dell服务器
    dell_r640.rst
    dell_r640_vs_r630.rst
    dell_t5820.rst
+   dell_t7920.rst
    dell_t5820_crash_debug.rst
    dell_t5820_nvme.rst
    dell_t5820_gpu.rst
@@ -22,6 +23,7 @@ Dell服务器
    build_rebaruefi.rst
    dell_t5820_smbbus_tape_mod_rebar.rst
    dell_t5820_flash_modified_bios.rst
+   dell_t5820_high_mmio.rst
    dell_t5820_fancotrol.rst
    dell_t5820_ubuntu_26.04.rst
    

@@ -81,8 +81,13 @@ HP Z8 G4按下开机按钮后，连续按 ``ESC`` 按键，则会进入启动菜
 
 - 主板另外带了两个独立的x8 PCIe，但是位置位于顶部狭小空间，需要通过官方定制的PCIe转接版转接 M.2 NVMe存储。好消息是一块转接板可以安装2个M.2接口的NVMe，内置了 :ref:`pcie_bifurcation` ，也就是总共 **可以安装4块NVMe** ；坏消息是每块转接板需要300RMB，两块转接板600够买一块入门级GPU计算卡了
 
-- Z8 G4内置了4个GPU电源线，也就是正好能够带动两块 :ref:`amd_mi50` ，正好我的另外两块 :ref:`tesla_a2` 无需外接电源。不过也意味着，官方默认就只标准支持2块双槽GPU，如果要再安装一块大功率的双槽GPU需要定制电源分叉线
+  - 我计划用这两个独立的x8 PCIe来安装 :ref:`connectx_4_lx` 和 :ref:`connectx_3` 以实现 容器/虚拟化 网络RDMA
+
+- Z8 G4内置了4个GPU电源线(Z8 G4 配备 4 根 6+2 GPU 电源线。每根线额定电压为 12.2V，电流为 18 安培，每根线可提供 219.6W 的功率，总共 878.4W)，也就是正好能够带动两块 :ref:`amd_mi50` ，正好我的另外两块 :ref:`tesla_a2` 无需外接电源。不过也意味着，官方默认就只标准支持2块双槽GPU，如果要再安装一块大功率的双槽GPU需要定制电源分叉线
 
 - 主机上方空了2个台式机光驱位置完全是鸡肋，浪费了空间
   
+参考
+======
 
+- `更新 - HP Z8 G4 工作站完整拆解（视频制作取得进展 - 还有很多要搞清楚！） <https://www.reddit.com/r/HSpecWorkstations/comments/1cj8exr/update_hp_z8_g4_workstation_full_teardown_video/?tl=zh-hans>`_

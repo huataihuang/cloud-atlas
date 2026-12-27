@@ -11,6 +11,7 @@ Mellanox 网络
    connectx_4_lx.rst
    connectx_4_lx_temperature_control.rst
    test_connectx_4_lx.rst
+   connectx_4_vpi.rst
 
 .. only::  subproject and html
 
